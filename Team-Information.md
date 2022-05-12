@@ -1,8 +1,8 @@
 # Team 4 Information 
 | SL No. | Name | Roll No. | USN | Email | Contact |
 |--------|------|----------|-----|-------|---------|
-|1|Avaneesh|1216|01fe21bcs200|01fe21bcs200@kletech.ac.in|9036312558|
-|2|Varun Patil|1200|01fe21bei000|000|000|
-|3|Somil Yadav|1208|01fe21bcs192|01fe21bcs192@kletech.ac.in|000|
-|4|Manoj Nayak|1200|01fe21bei000|000|000|
-|5|Darshan Mudakavi|1205|01fe21bcs189|01fe21bcs189@kletech.ac.in|000|
+|1|Darshan Mudakavi|1205|01fe21bcs189|01fe21bcs189@kletech.ac.in|000|
+|2|Somil Yadav|1208|01fe21bcs192|01fe21bcs192@kletech.ac.in|7385909344|
+|3|Avaneesh|1216|01fe21bcs200|01fe21bcs200@kletech.ac.in|9036312558|
+|4|Manoj Nayak|1254|01fe21bee048|01fe21bee048@kletech.ac.in|9148698884|
+|5|Varun Patil|1266|01fe21bei205|01fe21bei205@kletech.ac.in|7975342142|
