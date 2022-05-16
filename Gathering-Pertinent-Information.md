@@ -7,7 +7,7 @@
 |04| Servo motor | It is a closed-loop servomechanism that uses position feedback to control its motion and final position.| https://www.youtube.com/watch?v=mt5Qns3VXoI |
 |05| Motor driver | It is a dual H-Bridge motor driver which allows speed and direction control of two DC motors at the same time. | https://www.youtube.com/watch?v=mt5Qns3VXoI |
 |06| Cutting motor | The cutting mechanism depending entirely on shearing utilizes the principle of scissor action which causes cutting by bringing two edges to bear on one plane across the material to be cut. | https://www.youtube.com/watch?v=KN7Gcw-nIkk |
-|07| Servo motor SKU#HK15138 & Racks gear support| It is a closed-loop servomechanism that uses position feedback to control its motion and final position.|
+|07| Servo motor SKU#HK15138 & Racks gear support| It is a closed-loop servomechanism that uses position feedback to control its motion and final position.| https://www.youtube.com/watch?v=mt5Qns3VXoI |
 |08| Ultrasonic sensor | Used to measure distance, It generates high frequency sound and calculate the time interval between the sending of signal and the receiving of echo. | https://www.youtube.com/watch?v=KN7Gcw-nIkk |
 |09| Bluetooth device | Bluetooth module designed for wireless serial communication and it is paired to a master Bluetooth device such as PC, smart phones and tablet. | https://www.youtube.com/watch?v=mt5Qns3VXoI |
 |10| Power source(Battery) | Used to supply voltage for running the bot | https://youtu.be/mt5Qns3VXoI |
