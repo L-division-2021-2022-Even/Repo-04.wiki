@@ -20,4 +20,4 @@
 | | |  Electronics & Mechanical  | |
 |01| Weed Cutter | Battery, Bluetooth Controller Board, Motor, Servo Motor, Servo Finger, Ramp, Comb, Wheels | https://youtu.be/IWPhAQPK3cY |
 |02| Fruit Picker | Raspberry pi, Webcam, Dexter Arm, Switches, Water pump,  Control Switches | https://www.youtube.com/watch?v=tHXehprI3aM |
-|03| Agriculture Pesticide Spraying Bot | Arduino Board, Lithium ion Battery, Axle, Wheels | https://www.youtube.com/watch?v=KN7Gcw-nIkk |
+|03| Agriculture Pesticide Spraying Bot | Arduino Board, Lithium ion Battery, Axle, Wheels | https://www.youtube.com/watch?v=DgCk0s08jpc |
