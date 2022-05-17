@@ -12,3 +12,12 @@
 |09| Bluetooth device | Bluetooth module designed for wireless serial communication and it is paired to a master Bluetooth device such as PC, smart phones and tablet. | https://www.youtube.com/watch?v=mt5Qns3VXoI |
 |10| Power source(Battery) | Used to supply voltage for running the bot | https://youtu.be/mt5Qns3VXoI |
 |11| Connecting wires | Used to establish interaction between Arduino uno and all the electronic components included in our design | https://www.youtube.com/watch?v=uUT1WJN_mxY |
+
+
+# Some Projects on Agri Bots
+|Sl. No. | Name | Components / Parts used | Links |
+|--------|--------------------------|----------------------------------------|-------|
+| | |  Electronics & Mechanical  | |
+|01| Weed Cutter | Battery, Bluetooth Controller Board, Motor, Servo Motor, Servo Finger, Ramp, Comb, Wheels | https://youtu.be/IWPhAQPK3cY |
+|02| Fruit Picker | Raspberry pi, Webcam, Dexter Arm, Switches, Water pump,  Control Switches | https://www.youtube.com/watch?v=tHXehprI3aM |
+|03| Agriculture Pesticide Spraying Bot | Arduino Board, Lithium ion Battery, Axle, Wheels | https://www.youtube.com/watch?v=KN7Gcw-nIkk |
