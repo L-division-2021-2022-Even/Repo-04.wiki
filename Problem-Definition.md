@@ -5,13 +5,13 @@ It should remove thorns and leaves where one or more than one flower can be used
 
 | Sl. No | Questions | Answers | Objective | Function | Constraint |
 |--------|-----------|---------|-----------|----------|------------|
-|1|Dimensions of the bot?|3/4 ft x 3/4 ft x 3/4ft| | |Yes|
+|1|Dimensions of the bot?|max 2 ft x 2 ft x 2ft| | |Yes|
 |2|Is the bot portable ?|Yes, I want it to be portable|Yes| | |
 |3|Main function of bot ?|To remove thorns and leaves| |Yes| |
 |4|What kind of stripping material do want ?(plastic or metal)|Plastic is prefered| | |Yes|
 |5|Weight of the bot?|Light weight is prefered|Yes| | |
 |6|Accuracy in cleaning?|Above 90%| | |Yes|
-|7|What is the battery backup?|It is powered through electric source|Yes| | |
+|7|What is the battery backup?|It doesnt have battery backup|Yes| | |
 |8|Flower input is manual or automatic ?|Flower input is manual| | |Yes|
 |9|Do you want single flower or bouquet?|Both are ok| |Yes| |
 |10|Which packing material do you want to be used?|Aluminium sheets prefered| | |Yes|
@@ -25,3 +25,21 @@ It should remove thorns and leaves where one or more than one flower can be used
 |18|Type of material used in construction?|Plastic is prefered or 3D modelling|Yes| | |
 |19|Do you want manual control in case of Malfunction?|Yes| |Yes| |
 |20|What is the Budget?|Around 5,000| | |Yes|
+
+## Identifying Clients Objectives
+| Sl.No. | Objectives |
+|--------|------------|
+|1|The bot must be portable|
+|2|Bot must be light in weight|
+|3|Not neccesary to have a battery backup|
+|4|It is powered by AC source or Battery|
+|5|The waste generated must not be stored|
+|6|Maintenance of bot is easy|
+|7|Plastic or 3D modelling is prefered in material selection|
+
+
+## Identifying Constraints
+| Sl.No | Constraints |
+|-------|-------------|
+|1|Bots' max dimension should be 2ft x 2ft x 2ft|
+|2||
