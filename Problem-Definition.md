@@ -37,4 +37,10 @@ It should remove thorns and leaves where one or more than one flower can be used
 |6|Maintenance of bot is easy|
 |7|Plastic or 3D modelling is prefered in material selection|
 
+## Identifying Clients Constraints
+| Sl.No. | Objectives |
+|--------|------------|
 
+## Identifying Clients Functions
+| Sl.No. | Objectives |
+|--------|------------|
