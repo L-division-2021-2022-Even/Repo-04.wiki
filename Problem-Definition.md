@@ -38,8 +38,3 @@ It should remove thorns and leaves where one or more than one flower can be used
 |7|Plastic or 3D modelling is prefered in material selection|
 
 
-## Identifying Constraints
-| Sl.No | Constraints |
-|-------|-------------|
-|1|Bots' max dimension should be 2ft x 2ft x 2ft|
-|2||
