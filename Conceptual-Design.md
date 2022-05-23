@@ -15,6 +15,7 @@
 
 
 ## 3.2 Morphological Chart
+[SUBFUNCTION.docx](https://github.com/L-division-2021-2022-Even/Repo-04/files/8757122/SUBFUNCTION.docx)
 
 |Sl. No. |Subfuctions |Means 1 |Means 2 |Means 3 |Means 4|
 |--------|------------|--------|--------|--------|-------|
