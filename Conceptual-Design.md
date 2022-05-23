@@ -18,4 +18,6 @@
 
 |Sl. No. |Subfuctions |Means 1 |Means 2 |Means 3 |Means 4|
 |--------|------------|--------|--------|--------|-------|
-|1 |Removing leaves |![image](https://user-images.githubusercontent.com/105065789/169850988-84610062-25d1-46c6-a832-ed422c7a6ad7.png)|
+|1 |Removing leaves |![Plucker](https://user-images.githubusercontent.com/105065789/169854086-5af744a4-d183-4b57-8098-90d811a760f9.jpg)|![Remover](https://user-images.githubusercontent.com/105065789/169854631-f12fcca2-1dbe-47be-a5b9-70d851e25ec0.jpg)|![cutter](https://user-images.githubusercontent.com/105065789/169855377-55928d0e-886f-4a91-a4b1-aa6cdb35b070.jpg)|![stripper](https://userimages.githubusercontent.com/105065789/169854790-38500e92-7c35-4cd7-a3a2-86a6df712f54.jpg)|
+
+
