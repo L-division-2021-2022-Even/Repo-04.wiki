@@ -18,6 +18,8 @@
 
 |Sl. No. |Subfuctions |Means 1 |Means 2 |Means 3 |Means 4|
 |--------|------------|--------|--------|--------|-------|
-|1 |Removing leaves |![Plucker](https://user-images.githubusercontent.com/105065789/169854086-5af744a4-d183-4b57-8098-90d811a760f9.jpg)|![Remover](https://user-images.githubusercontent.com/105065789/169854631-f12fcca2-1dbe-47be-a5b9-70d851e25ec0.jpg)|![cutter](https://user-images.githubusercontent.com/105065789/169855377-55928d0e-886f-4a91-a4b1-aa6cdb35b070.jpg)|![stripper](https://userimages.githubusercontent.com/105065789/169854790-38500e92-7c35-4cd7-a3a2-86a6df712f54.jpg)|
+|1 |Removing thorns |![Plucker](https://user-images.githubusercontent.com/105065789/169874564-f5be97e5-8a8f-4e74-a23c-4f8308f25d24.jpg)|![Remover](https://user-images.githubusercontent.com/105065789/169874679-1ea5041b-01cd-46c3-83d2-5a19b239afc6.jpg)|![cutter](https://user-images.githubusercontent.com/105065789/169874756-2f1a0514-539a-4196-a1b7-836d301a2576.jpg)|![stripper](https://user-images.githubusercontent.com/105065789/169874831-9accc7a0-b4c2-47e3-a33f-dc8e92c838fa.jpg)|
+
+
 
 
