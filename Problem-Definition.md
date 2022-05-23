@@ -1,8 +1,5 @@
 # Bouquet Making Machine
 
-Design a "bouquet machine", which is portable and comparitively light in weight, the power source can be either AC source or a battery, the maintenance of battery and wastage must be easy and material can be 3D-modelled or plastic can be used. 
-Bot must be 3/4 ft x 3/4 ft x 3/4ft , cleaning accuracy must be 90% flower inout is manual, and the casting material must not be transparent, design must be for the rose, budget should be around 5,000. 
-It should remove thorns and leaves where one or more than one flower can be used to prepare a bouquet also the length of stem can be adjusted suitably, stacking of flowers is also user dependent, where manual control can be taken in case of a malfunction.
 
 
 | Sl. No | Questions | Answers | Objective | Function | Constraint |
@@ -59,3 +56,7 @@ It should remove thorns and leaves where one or more than one flower can be used
 |3|It should ask for specifying length of the stem|
 |4|Choice for stacking flowers in one go|
 |5|Manual control should be given in case of malfunctioning|
+
+Design a "bouquet machine", which is portable and comparitively light in weight, the power source can be either AC source or a battery, the maintenance of battery and wastage must be easy and material can be 3D-modelled or plastic can be used. 
+Bot must be 3/4 ft x 3/4 ft x 3/4ft , cleaning accuracy must be 90% flower inout is manual, and the casting material must not be transparent, design must be for the rose, budget should be around 5,000. 
+It should remove thorns and leaves where one or more than one flower can be used to prepare a bouquet also the length of stem can be adjusted suitably, stacking of flowers is also user dependent, where manual control can be taken in case of a malfunction.
