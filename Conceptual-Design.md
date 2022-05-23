@@ -15,12 +15,5 @@
 
 
 ## 3.2 Morphological Chart
-[SUBFUNCTION.docx](https://github.com/L-division-2021-2022-Even/Repo-04/files/8757122/SUBFUNCTION.docx)
-
-|Sl. No. |Subfuctions |Means 1 |Means 2 |Means 3 |Means 4|
-|--------|------------|--------|--------|--------|-------|
-|1 |Removing thorns |![Plucker](https://user-images.githubusercontent.com/105065789/169874564-f5be97e5-8a8f-4e74-a23c-4f8308f25d24.jpg)|![Remover](https://user-images.githubusercontent.com/105065789/169874679-1ea5041b-01cd-46c3-83d2-5a19b239afc6.jpg)|![cutter](https://user-images.githubusercontent.com/105065789/169874756-2f1a0514-539a-4196-a1b7-836d301a2576.jpg)|![stripper](https://user-images.githubusercontent.com/105065789/169874831-9accc7a0-b4c2-47e3-a33f-dc8e92c838fa.jpg)|
-
-
-
+![NEW](https://user-images.githubusercontent.com/105217249/169880846-b207d140-2129-4ebd-8b17-055aceb8ab94.png)
 
