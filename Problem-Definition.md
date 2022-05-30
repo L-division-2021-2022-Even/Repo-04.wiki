@@ -7,21 +7,21 @@
 |1|Dimensions of the bot?|max 2 ft x 2 ft x 2ft| | |Yes|
 |2|Is the bot portable ?|Yes, I want it to be portable|Yes| | |
 |3|Main function of bot ?|To remove thorns and leaves| |Yes| |
-|4|What kind of stripping material do want ?(plastic or metal)|Plastic is prefered| | |Yes|
+|4||| | |Yes|
 |5|Weight of the bot?|Light weight is prefered|Yes| | |
-|6|Accuracy in cleaning?|Above 90%| | |Yes|
-|7|What is the battery backup?|It doesn't have battery backup|Yes| | |
+|6||| | |Yes|
+|7|||Yes| | |
 |8|Flower input is manual or automatic ?|Flower input is manual| | |Yes|
 |9|Do you want single flower or bouquet?|Both are ok| |Yes| |
 |10|Which packing material do you want to be used?|Aluminium sheets preferred| | |Yes|
-|11|Do you want a battery powered or AC powered product ?|Both are ok|Yes| | |
+|11|||Yes| | |
 |12|Do want wastage material to be stored?|No|Yes| | |
 |13|Do you want to specify the length of the stem ?|Yes| |Yes| |
 |14|What type of casing do you want colored or transparent ?|Casing must not be transparent| | |Yes|
 |15|Maintaince of wastage and machine ?|Its easy to handle|Yes| | |
-|16|How many types of flowers do you want to stack?|Preferably roses| | |Yes|
+|16||| | |Yes|
 |17|How many flowers you want to stack in one go ?|one or multiple| |Yes| |
-|18|Type of material used in construction?|Plastic is preferred or 3D modelling|Yes| | |
+|18|||Yes| | |
 |19|Do you want manual control in case of Malfunction?|Yes| |Yes| |
 |20|What is the Budget?|Around 5,000| | |Yes|
 
@@ -30,32 +30,32 @@
 |--------|------------|
 |1|The bot must be portable|
 |2|Bot must be light in weight|
-|3|Not necessary to have a battery backup|
-|4|It is powered by AC source or Battery|
+|3||
+|4||
 |5|The waste generated must not be stored|
 |6|Maintenance of bot is easy|
-|7|Plastic or 3D modelling is preferred in material selection|
+|7||
 
 ### Problem Definition 3.1
 
 
 ## 3.2 Identifying Clients Constraints
-| Sl. No. | Objectives |
+| Sl. No. | Constraints |
 |--------|------------|
 |1|Dimensions of the bot must be max 2 ft x 2 ft x 2ft|
-|2|Stripping material should be of plastic|
-|3|Accuracy of cleaning should be more than 90 percent|
+|2||
+|3||
 |4|Only roses should be stacked|
 |5|Flower input should be manual|
 |6|Aluminium sheet should be used as a packing material|
-|7|Casing must not be transparent|
+|7||
 |8|Budget should be around 5000rs|
 
 ### Problem Definition 3.2
 
 
 ## 3.3 Identifying Clients Functions
-| Sl. No. | Objectives |
+| Sl. No. | Functions |
 |--------|------------|
 |1|Main function is to remove thorns and leaves|
 |2|Option for single flower or a bouquet|
