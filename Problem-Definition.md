@@ -25,7 +25,7 @@
 |19|Do you want manual control in case of Malfunction?|Yes| |Yes| |
 |20|What is the Budget?|Around 5,000| | |Yes|
 
-## Identifying Clients Objectives
+## 3.1 Identifying Clients Objectives
 | Sl. No. | Objectives |
 |--------|------------|
 |1|The bot must be portable|
@@ -36,7 +36,10 @@
 |6|Maintenance of bot is easy|
 |7|Plastic or 3D modelling is preferred in material selection|
 
-## Identifying Clients Constraints
+### Problem Definition 3.1
+
+
+## 3.2 Identifying Clients Constraints
 | Sl. No. | Objectives |
 |--------|------------|
 |1|Dimensions of the bot must be max 2 ft x 2 ft x 2ft|
@@ -48,7 +51,10 @@
 |7|Casing must not be transparent|
 |8|Budget should be around 5000rs|
 
-## Identifying Clients Functions
+### Problem Definition 3.2
+
+
+## 3.3 Identifying Clients Functions
 | Sl. No. | Objectives |
 |--------|------------|
 |1|Main function is to remove thorns and leaves|
@@ -56,6 +62,9 @@
 |3|It should ask for specifying length of the stem|
 |4|Choice for stacking flowers in one go|
 |5|Manual control should be given in case of malfunctioning|
+
+### Problem Definition 3.3
+
 
 Design a "bouquet machine", which is portable and comparitively light in weight, the power source can be either AC source or a battery, the maintenance of battery and wastage must be easy and material can be 3D-modelled or plastic can be used. 
 Bot must be 3/4 ft x 3/4 ft x 3/4ft , cleaning accuracy must be 90% flower inout is manual, and the casting material must not be transparent, design must be for the rose, budget should be around 5,000. 
